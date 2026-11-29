@@ -1,9 +1,10 @@
 # example-plugin-api
 
-[![version](https://img.shields.io/github/v/release/flowscripter/example-plugin-api?sort=semver)](https://github.com/flowscripter/example-plugin-api/releases)
-[![build](https://img.shields.io/github/actions/workflow/status/flowscripter/example-plugin-api/release-bun-library.yml)](https://github.com/flowscripter/example-plugin-api/actions/workflows/release-bun-library.yml)
-[![docs](https://img.shields.io/badge/docs-API-blue)](https://flowscripter.github.io/example-plugin-api/index.html)
-[![license: MIT](https://img.shields.io/github/license/flowscripter/example-plugin-api)](https://github.com/flowscripter/example-plugin-api/blob/main/LICENSE)
+[![version](https://raw.githubusercontent.com/flowscripter/example-plugin-api/badges/version.svg)](https://github.com/flowscripter/example-plugin-api/releases)
+[![build](https://github.com/flowscripter/example-plugin-api/actions/workflows/release-bun-library.yml/badge.svg?branch=main)](https://github.com/flowscripter/example-plugin-api/actions/workflows/release-bun-library.yml)
+[![coverage](https://raw.githubusercontent.com/flowscripter/example-plugin-api/badges/coverage.svg)](https://github.com/flowscripter/example-plugin-api/actions/workflows/release-bun-library.yml?query=branch%3Amain)
+[![docs](https://raw.githubusercontent.com/flowscripter/example-plugin-api/badges/docs.svg)](https://flowscripter.github.io/example-plugin-api/index.html)
+[![license](https://raw.githubusercontent.com/flowscripter/example-plugin-api/badges/license.svg)](https://github.com/flowscripter/example-plugin-api/blob/main/LICENSE)
 
 > Example plugin API for the
 > [dynamic-plugin-framework](https://github.com/flowscripter/dynamic-plugin-framework)

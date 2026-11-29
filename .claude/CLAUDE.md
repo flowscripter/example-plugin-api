@@ -29,3 +29,7 @@ bunx typedoc --readme none index.ts
 
 - `index.ts` -- sole source file; exports `EXTENSION_POINT_1` (string identifier) and `ExtensionPoint1` (interface with `sayHello()`) for use by plugin implementations
 - No `src/` or `tests/` directories -- the API surface is minimal and lives entirely in `index.ts`
+
+## Badges
+
+README badges (version, coverage, docs, license) are SVGs on the orphan `badges` branch, written by the release workflow. With no tests the coverage badge shows `n/a` and the org default coverage gate passes.
