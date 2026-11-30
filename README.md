@@ -1,8 +1,8 @@
 # example-plugin-api
 
 [![version](https://raw.githubusercontent.com/flowscripter/example-plugin-api/badges/version.svg)](https://github.com/flowscripter/example-plugin-api/releases)
-[![build](https://github.com/flowscripter/example-plugin-api/actions/workflows/release-bun-library.yml/badge.svg?branch=main)](https://github.com/flowscripter/example-plugin-api/actions/workflows/release-bun-library.yml)
-[![coverage](https://raw.githubusercontent.com/flowscripter/example-plugin-api/badges/coverage.svg)](https://github.com/flowscripter/example-plugin-api/actions/workflows/release-bun-library.yml?query=branch%3Amain)
+[![build](https://github.com/flowscripter/example-plugin-api/actions/workflows/release-bun-library.yml/badge.svg?branch=main)](https://github.com/flowscripter/example-plugin-api/actions/workflows/release-bun-library.yml?query=branch%3Amain+is%3Asuccess)
+[![coverage](https://raw.githubusercontent.com/flowscripter/example-plugin-api/badges/coverage.svg)](https://github.com/flowscripter/example-plugin-api/blob/badges/coverage.md)
 [![docs](https://raw.githubusercontent.com/flowscripter/example-plugin-api/badges/docs.svg)](https://flowscripter.github.io/example-plugin-api/index.html)
 [![license](https://raw.githubusercontent.com/flowscripter/example-plugin-api/badges/license.svg)](https://github.com/flowscripter/example-plugin-api/blob/main/LICENSE)
 
