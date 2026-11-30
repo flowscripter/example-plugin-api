@@ -6,7 +6,7 @@
 [![docs](https://raw.githubusercontent.com/flowscripter/example-plugin-api/badges/docs.svg)](https://flowscripter.github.io/example-plugin-api/index.html)
 [![license](https://raw.githubusercontent.com/flowscripter/example-plugin-api/badges/license.svg)](https://github.com/flowscripter/example-plugin-api/blob/main/LICENSE)
 
-> Example plugin API for the
+> Example plugin API for
 > [dynamic-plugin-framework](https://github.com/flowscripter/dynamic-plugin-framework)
 
 ## Bun Module Usage
